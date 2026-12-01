@@ -9,7 +9,7 @@ using namespace std;
 template<class T>
 class DynamicArray {
 public:
-    DynamicArray() {
+    DynamicArray() {      // We added a default constructor so you can do DynamicArray<DynamicArray<T>> and so dummy can be created with the default constructor
         int size = 1;
         els = new T[size];
         capacity = size; 
