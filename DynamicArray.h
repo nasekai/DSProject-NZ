@@ -9,6 +9,11 @@ using namespace std;
 template<class T>
 class DynamicArray {
 public:
+    DynamicArray() {
+        int size = 1;
+        els = new T[size];
+        capacity = size; 
+    }
     DynamicArray(int size) {
         if (size <= 0) size = 1;
         els = new T[size]; capacity = size;
