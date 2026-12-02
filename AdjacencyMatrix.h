@@ -31,8 +31,8 @@ bool hasEdge (int u, int v) {
     if (matrix[u][v] == 0) return false; 
     else return true; 
 }
-void getNeighbors(int u){
-    if (u > numVerticies-1 || u<0) return;
+bool getNeighbors(int u){
+    if (u > numVerticies-1 || u<0) return false;
     else{
     bool firstNeighbor = true;
     for (int v = 0; v <= numVerticies-1; v++){
@@ -43,6 +43,7 @@ void getNeighbors(int u){
        } 
     }
     cout << "\n";
+    return true; 
 }
 }
 private:
