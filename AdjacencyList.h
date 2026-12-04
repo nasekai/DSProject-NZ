@@ -14,6 +14,7 @@ public:
     bool addEdge(int u, int v){
         if ((u > numVerticies-1 || u < 0) || (v > numVerticies-1 || v < 0)) return false;
         AdjList[u].insert(v);
+        AdjList[v].insert(u);
         return true; 
     }
     bool hasEdge (int u, int v) {
