@@ -83,8 +83,9 @@ int foundMatrixCon = 0;
 auto start3 = chrono::steady_clock::now();
 
 for (i = 0; i <= numEdges-1; i++){
-    matrix.hasEdge(edges[i].u, edges[i].v);
-    foundMatrixCon++;
+    if (matrix.hasEdge(edges[i].u, edges[i].v)){
+        foundMatrixCon++;
+    }
 } 
 
 auto end3 = chrono::steady_clock::now();
@@ -99,8 +100,9 @@ int foundListCon = 0;
 auto start4 = chrono::steady_clock::now();
 
 for (i = 0; i <= numEdges-1; i++){
-    list.hasEdge(edges[i].u, edges[i].v);
-    foundListCon++;
+    if (list.hasEdge(edges[i].u, edges[i].v)){
+         foundListCon++;
+    }
 } 
 
 auto end4 = chrono::steady_clock::now();
