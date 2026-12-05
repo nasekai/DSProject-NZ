@@ -46,7 +46,19 @@ bool getNeighbors(int u){
     return true; 
 }
 }
+int sumNeighbors(int u){ //for the getting all neighbors test
+    int sum =0;
+    if (u > numVerticies-1 || u<0) return dummy;
+    for (int v = 0; v <= numVerticies-1; v++){
+       if (matrix[u][v] == 1){
+          sum = sum + v;  
+       } 
+    }
+    return sum; 
+}
+
 private:
+int dummy = -1; //for invalid choices in sumNeighbors
 int numVerticies; 
 DynamicArray<DynamicArray<int>> matrix; 
 

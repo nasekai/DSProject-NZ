@@ -73,7 +73,6 @@ bool LinkedList<T>::display(){
     cout << "\n";
     return true; 
 }
-
 template <class T>
 void LinkedList<T>::insert(const T & el) {
     Node<T> * newNode = new Node<T>;
